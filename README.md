@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Spandan Chatterjee
+ Hi there 👋 I'm Spandan Chatterjee
 
 <h3 align="center">AI Engineer • Machine Learning Researcher • Healthcare AI • Full-Stack Developer</h3>
 
