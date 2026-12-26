@@ -3,51 +3,39 @@
 \<h3 align="center">AI Engineer • Machine Learning • Operations Research • Full-Stack Developer\</h3>
 
 \<p align="center">
-Building intelligent, data-driven systems — from machine learning research and mathematical optimization to production-oriented full-stack applications.
+&#x20; Building intelligent, data-driven systems — from machine learning research and mathematical optimization to production-oriented full-stack applications.
 \</p>
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/spandanchatterjee9](https://github.com/spandanchatterjee9)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
 &#x20; \</a>
 &#x20; \<a href="[https://www.linkedin.com/in/spandan-chatterjee-871986295/](https://www.linkedin.com/in/spandan-chatterjee-871986295/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
 &#x20; \</a>
-&#x20; \<a href="mailto\:spandanchatterjee29\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)"/>
+&#x20; \<a href="mailto\:spandan.chatterjee\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" alt="Email"/>
 &#x20; \</a>
 \</p>
 
 ---
 
-## 📑 Table of Contents
+## 👨‍💻 About Me
 
-- [About Me](#-about-me)
-- [Technical Skills](#-technical-skills)
-- [Featured Projects](#-featured-projects)
-- [Research and Engineering](#-research-and-engineering)
-- [GitHub Analytics](#-github-analytics)
-- [Current Focus](#-current-focus)
-- [Connect](#-connect-with-me)
-
----
-
-## 💫 About Me
-
-I'm a Computer Science student at **Manipal Institute of Technology, Manipal**, interested in building scalable software systems that combine machine learning, mathematical optimization, and backend engineering.
+I'm a Computer Science student at **Manipal Institute of Technology, Manipal**, interested in building intelligent software systems that combine machine learning, mathematical optimization, and backend engineering.
 
 I enjoy working across the complete engineering lifecycle: understanding a problem, designing an architecture, developing algorithms, building APIs and interfaces, testing functionality, and preparing systems for deployment.
 
 ### 🔭 Currently Working On
 
 - ⚙️ **OptiCrew** — Oil & Gas Workforce Optimization and Scheduling Platform.
-- 🏗️ **Swastika Nirman Group** — Real estate CRM and business management platform.
+- 🏗️ **Swastika Nirman Group** — Real Estate CRM and Business Management Platform.
 - 🤖 **MCube AI Sizing Estimator** — Enterprise GenAI application for deployment sizing recommendations.
 - 🩺 **Healthcare AI Research** — Explainable machine learning and Electronic Nose disease-screening systems.
 
-*OptiCrew, Swastika Nirman Group and MCube are ongoing project work; public repository links will be added when those repositories are published.*
+*OptiCrew, Swastika Nirman Group and MCube are ongoing projects. Their public repository links will be added when published.*
 
-### 🧠 Research and Technical Interests
+### 🧠 Areas of Interest
 
 - Machine Learning and Deep Learning
 - Healthcare AI and Multimodal Learning
@@ -65,57 +53,57 @@ I enjoy working across the complete engineering lifecycle: understanding a probl
 ### Languages
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)" alt="SQL"/>
 \</p>
 
 ### AI / Machine Learning
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge](https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>
+&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)" alt="Pandas"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)" alt="NumPy"/>
+&#x20; \<img src="[https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge](https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge)" alt="SHAP"/>
+&#x20; \<img src="[https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)" alt="MLflow"/>
+&#x20; \<img src="[https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge)" alt="Optuna"/>
 \</p>
 
 ### Optimization and Operations Research
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge&logo=google](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge\&logo=google)"/>
-&#x20; \<img src="[https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge](https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MILP-00897B?style=for-the-badge](https://img.shields.io/badge/MILP-00897B?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge](https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge](https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge&logo=google](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge\&logo=google)" alt="Google OR-Tools"/>
+&#x20; \<img src="[https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge](https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge)" alt="CP-SAT"/>
+&#x20; \<img src="[https://img.shields.io/badge/MILP-00897B?style=for-the-badge](https://img.shields.io/badge/MILP-00897B?style=for-the-badge)" alt="MILP"/>
+&#x20; \<img src="[https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge](https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge)" alt="PuLP"/>
+&#x20; \<img src="[https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge](https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge)" alt="HiGHS"/>
 \</p>
 
 ### Backend and Frontend
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask)"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs)"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
+&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django"/>
+&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask)" alt="Flask"/>
+&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React"/>
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs)" alt="Next.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)" alt="REST APIs"/>
 \</p>
 
 ### Databases and Infrastructure
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge\&logo=mariadb)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+&#x20; \<img src="[https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge\&logo=mariadb)" alt="MariaDB"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb)" alt="MongoDB"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)" alt="Docker"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)" alt="Git"/>
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
 \</p>
 
 ---
@@ -128,7 +116,7 @@ I enjoy working across the complete engineering lifecycle: understanding a probl
 
 A workforce optimization and scheduling platform designed to help Oil & Gas operations assign employees to shifts while satisfying operational requirements and controlling workforce costs.
 
-**Engineering highlights**
+**Engineering Highlights**
 
 - Full-stack architecture using React, TypeScript, Django REST Framework and PostgreSQL.
 - Workforce management covering locations, employees, job roles, shifts and staffing requirements.
@@ -141,15 +129,13 @@ A workforce optimization and scheduling platform designed to help Oil & Gas oper
 
 **Tech Stack:** Python · Django · DRF · React · TypeScript · PostgreSQL · OR-Tools · CP-SAT · PuLP · HiGHS · Docker
 
-*Repository link will be added after publication.*
-
 ### 🏗️ 2. Swastika Nirman Group — Real Estate CRM Platform
 
 **Status:** Active development · Private project
 
 A full-stack real estate management and CRM platform for Swastika Nirman Group, an Ongole-based real estate developer.
 
-**Project scope**
+**Project Scope**
 
 - Real estate project and property management.
 - Customer enquiry and lead management.
@@ -160,13 +146,11 @@ A full-stack real estate management and CRM platform for Swastika Nirman Group, 
 
 **Architecture:** React / Next.js · Django REST Framework · PostgreSQL · Cloud Storage · Docker
 
-*Repository link will be added after publication.*
-
 ### 🤖 3. MCube AI Sizing Estimator — Enterprise GenAI Application
 
 An AI-powered application designed to generate deployment sizing recommendations from infrastructure requirements.
 
-**Engineering highlights**
+**Engineering Highlights**
 
 - Next.js and React frontend.
 - Separate FastAPI backend and AI service.
@@ -176,19 +160,17 @@ An AI-powered application designed to generate deployment sizing recommendations
 
 **Tech Stack:** Python · FastAPI · Next.js · React · LLMs · MariaDB · Docker
 
-*Repository link not currently available publicly.*
-
 ---
 
 ### 🩺 Healthcare AI and Machine Learning
 
 ### 4. NeuroScreen AI — Explainable Alzheimer's Staging
 
-[**Repository →**](https://github.com/spandanchatterjee9/alzheimers-ai-detection-system)
+[**View Repository →**](https://github.com/spandanchatterjee9/alzheimers-ai-detection-system)
 
 An academic research framework for three-class cognitive impairment staging using structural MRI and clinical biomarkers.
 
-**Research and engineering**
+**Research and Engineering**
 
 - Harmonized OASIS-1 and ADNI MRI and clinical cohorts.
 - Evaluated 475 MRI scans from 320 unique subjects.
@@ -198,7 +180,7 @@ An academic research framework for three-class cognitive impairment staging usin
 - Audited training and evaluation pipelines for target leakage.
 - Model registry and documented experiment comparisons.
 
-**Selected repository-reported results**
+**Selected Repository-Reported Results**
 
 | Model                                  | Evaluation                |                   Result |
 | -------------------------------------- | ------------------------- | -----------------------: |
@@ -212,7 +194,7 @@ The historical single-split result is not an MRI-only result. The research repos
 
 ### 5. E-Nose Prostate Cancer Detection with Explainable AI
 
-[**Repository →**](https://github.com/spandanchatterjee9/E-Nose-Prostate-Cancer-XAI)
+[**View Repository →**](https://github.com/spandanchatterjee9/E-Nose-Prostate-Cancer-XAI)
 
 An explainable AI research platform for classifying prostate cancer and benign prostatic hyperplasia using temporal VOC sensor responses from a 32-channel Electronic Nose.
 
@@ -229,7 +211,7 @@ An explainable AI research platform for classifying prostate cancer and benign p
 
 ### 6. E-Nose Diabetes Screening Platform
 
-[**Repository →**](https://github.com/spandanchatterjee9/e-nose_diabetes_platform)
+[**View Repository →**](https://github.com/spandanchatterjee9/e-nose_diabetes_platform)
 
 A modular AI research platform for diabetes-risk screening using Electronic Nose sensor telemetry.
 
@@ -246,7 +228,7 @@ A modular AI research platform for diabetes-risk screening using Electronic Nose
 
 ### 7. GENETIC_ML — Alzheimer's Clinical Risk Prediction
 
-[**Repository →**](https://github.com/spandanchatterjee9/GENETIC_ML)
+[**View Repository →**](https://github.com/spandanchatterjee9/GENETIC_ML)
 
 A separate clinical tabular machine learning application for Alzheimer's risk classification using demographic, cognitive and clinical parameters.
 
@@ -269,7 +251,7 @@ A separate clinical tabular machine learning application for Alzheimer's risk cl
 
 ### 8. CampusTrace — Privacy-Aware Blockchain DApp
 
-[**Repository →**](https://github.com/spandanchatterjee9/CampusTrace_DApp)
+[**View Repository →**](https://github.com/spandanchatterjee9/CampusTrace_DApp)
 
 A decentralized campus lost-and-found registry built using Ethereum smart contracts.
 
@@ -286,7 +268,7 @@ A decentralized campus lost-and-found registry built using Ethereum smart contra
 
 ### 9. RevRent-ML — Vehicle Rental Price Comparison
 
-[**Repository →**](https://github.com/spandanchatterjee9/RevRent-ML)
+[**View Repository →**](https://github.com/spandanchatterjee9/RevRent-ML)
 
 A full-stack vehicle rental price comparison platform that aggregates listings from multiple vendors.
 
@@ -302,7 +284,7 @@ A full-stack vehicle rental price comparison platform that aggregates listings f
 
 ### 10. Software Engineering Project
 
-[**Repository →**](https://github.com/spandanchatterjee9/SE_PROJECT)
+[**View Repository →**](https://github.com/spandanchatterjee9/SE_PROJECT)
 
 A software engineering project demonstrating frontend development using core web technologies.
 
@@ -326,11 +308,18 @@ A software engineering project demonstrating frontend development using core web
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=spandanchatterjee9&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=spandanchatterjee9\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)"/> \</p>
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=spandanchatterjee9&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=spandanchatterjee9\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics and commit totals"/>
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" alt="Most used programming languages"/>
+\</p>
 
-\<p align="center">   \<img width="80%" src="[https://streak-stats.demolab.com?user=spandanchatterjee9&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=spandanchatterjee9\&theme=tokyonight\&hide_border=true)"/> \</p>
+\<p align="center">   \<img width="80%" src="[https://streak-stats.demolab.com?user=spandanchatterjee9&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=spandanchatterjee9\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9\&theme=tokyo-night\&hide_border=true\&area=true)"/> \</p>
+\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub contribution activity"/> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/github/followers/spandanchatterjee9?style=for-the-badge&label=Followers](https://img.shields.io/github/followers/spandanchatterjee9?style=for-the-badge\&label=Followers)" alt="GitHub followers"/>   \<img src="[https://img.shields.io/github/stars/spandanchatterjee9?style=for-the-badge&label=Total%20Stars](https://img.shields.io/github/stars/spandanchatterjee9?style=for-the-badge\&label=Total%20Stars)" alt="GitHub stars"/>   \<img src="[https://img.shields.io/github/commit-activity/y/spandanchatterjee9/alzheimers-ai-detection-system?style=for-the-badge&label=NeuroScreen%20Commits%2FYear](https://img.shields.io/github/commit-activity/y/spandanchatterjee9/alzheimers-ai-detection-system?style=for-the-badge\&label=NeuroScreen%20Commits%2FYear)" alt="NeuroScreen yearly commits"/> \</p>
+
+*GitHub statistics are fetched dynamically by the services above. They may be cached and can take time to refresh. The commit activity badge shown here is for NeuroScreen only; the statistics card displays the broader account commit total.*
 
 ---
 
@@ -356,9 +345,21 @@ Interested in:
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/spandan-chatterjee-871986295/](https://www.linkedin.com/in/spandan-chatterjee-871986295/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="mailto\:spandanchatterjee29\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)"/>   \</a>   \<a href="[https://github.com/spandanchatterjee9](https://github.com/spandanchatterjee9)">     \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/spandan-chatterjee-871986295/](https://www.linkedin.com/in/spandan-chatterjee-871986295/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:spandan.chatterjee\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/spandanchatterjee9](https://github.com/spandanchatterjee9)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=spandanchatterjee9&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=spandanchatterjee9\&style=for-the-badge\&color=blue)"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=spandanchatterjee9&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=spandanchatterjee9\&style=for-the-badge\&color=blue)" alt="Profile views"/>
+\</p>
 
 \<h3 align="center">
 &#x20; Building practical systems at the intersection of AI, optimization and software engineering.
