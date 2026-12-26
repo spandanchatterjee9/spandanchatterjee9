@@ -1,366 +1,330 @@
-# Hi there 👋 I'm Spandan Chatterjee
 
-\<h3 align="center">AI Engineer • Machine Learning • Operations Research • Full-Stack Developer\</h3>
+<div align="center">
 
-\<p align="center">
-&#x20; Building intelligent, data-driven systems — from machine learning research and mathematical optimization to production-oriented full-stack applications.
-\</p>
+# Hi, I'm Spandan Chatterjee 👋
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/spandanchatterjee9](https://github.com/spandanchatterjee9)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/spandan-chatterjee-871986295/](https://www.linkedin.com/in/spandan-chatterjee-871986295/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:spandan.chatterjee\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" alt="Email"/>
-&#x20; \</a>
-\</p>
+### AI Engineer | Machine Learning | Operations Research | Full-Stack Developer
+
+Building intelligent systems through AI, mathematical optimization and software engineering.
+
+<a href="https://github.com/spandanchatterjee9">
+  <img src="https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/spandan-chatterjee-871986295/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:spandan.chatterjee@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at **Manipal Institute of Technology, Manipal**, interested in building intelligent software systems that combine machine learning, mathematical optimization, and backend engineering.
+I'm a Computer Science student at **Manipal Institute of Technology**, interested in engineering intelligent systems that solve real-world problems.
 
-I enjoy working across the complete engineering lifecycle: understanding a problem, designing an architecture, developing algorithms, building APIs and interfaces, testing functionality, and preparing systems for deployment.
+My work combines:
 
-### 🔭 Currently Working On
+- **AI & Machine Learning:** Predictive modelling, deep learning, healthcare AI and explainable AI.
+- **Operations Research:** Constraint programming, mathematical optimization and workforce scheduling.
+- **Software Engineering:** Full-stack applications, backend architecture, APIs and databases.
+- **Generative AI:** LLM-powered applications and intelligent recommendation systems.
+- **Cloud & DevOps:** Containerization, infrastructure as code and deployment workflows.
 
-- ⚙️ **OptiCrew** — Oil & Gas Workforce Optimization and Scheduling Platform.
-- 🏗️ **Swastika Nirman Group** — Real Estate CRM and Business Management Platform.
-- 🤖 **MCube AI Sizing Estimator** — Enterprise GenAI application for deployment sizing recommendations.
-- 🩺 **Healthcare AI Research** — Explainable machine learning and Electronic Nose disease-screening systems.
-
-*OptiCrew, Swastika Nirman Group and MCube are ongoing projects. Their public repository links will be added when published.*
-
-### 🧠 Areas of Interest
-
-- Machine Learning and Deep Learning
-- Healthcare AI and Multimodal Learning
-- Explainable AI (XAI)
-- Mathematical Optimization and Operations Research
-- Constraint Programming and Mixed-Integer Optimization
-- Generative AI and LLM-powered applications
-- Backend Architecture and Production ML Systems
-- MLOps, Model Evaluation and Reproducibility
+I enjoy working across the complete engineering lifecycle — from understanding a problem and designing its mathematical or software architecture to implementation, testing and deployment.
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
-### Languages
+**Languages**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)" alt="SQL"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-### AI / Machine Learning
+**AI / Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)" alt="Pandas"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)" alt="NumPy"/>
-&#x20; \<img src="[https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge](https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge)" alt="SHAP"/>
-&#x20; \<img src="[https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)" alt="MLflow"/>
-&#x20; \<img src="[https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge)" alt="Optuna"/>
-\</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
+![SHAP](https://img.shields.io/badge/SHAP-Explainable_AI-red?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
+![Optuna](https://img.shields.io/badge/Optuna-Optimization-4B8BBE?style=flat-square)
 
-### Optimization and Operations Research
+**Optimization & Operations Research**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge&logo=google](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge\&logo=google)" alt="Google OR-Tools"/>
-&#x20; \<img src="[https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge](https://img.shields.io/badge/CP--SAT-1565C0?style=for-the-badge)" alt="CP-SAT"/>
-&#x20; \<img src="[https://img.shields.io/badge/MILP-00897B?style=for-the-badge](https://img.shields.io/badge/MILP-00897B?style=for-the-badge)" alt="MILP"/>
-&#x20; \<img src="[https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge](https://img.shields.io/badge/PuLP-2E7D32?style=for-the-badge)" alt="PuLP"/>
-&#x20; \<img src="[https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge](https://img.shields.io/badge/HiGHS-546E7A?style=for-the-badge)" alt="HiGHS"/>
-\</p>
+![OR Tools](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=flat-square)
+![CP SAT](https://img.shields.io/badge/CP--SAT-1565C0?style=flat-square)
+![MILP](https://img.shields.io/badge/MILP-00897B?style=flat-square)
+![PuLP](https://img.shields.io/badge/PuLP-2E7D32?style=flat-square)
+![HiGHS](https://img.shields.io/badge/HiGHS-546E7A?style=flat-square)
 
-### Backend and Frontend
+**Backend & Frontend**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django"/>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask)" alt="Flask"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React"/>
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs)" alt="Next.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)" alt="REST APIs"/>
-\</p>
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss)
 
-### Databases and Infrastructure
+**Databases, Cloud & Tools**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge\&logo=mariadb)" alt="MariaDB"/>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb)" alt="MongoDB"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)" alt="Docker"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square)
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⚙️ 1. OptiCrew — Oil & Gas Workforce Optimization Platform
+### 1. OptiCrew — Oil & Gas Workforce Optimization
 
-**Status:** Active development · Private project
+[**View Repository →**](https://github.com/spandanchatterjee9/OptiCrew)
 
-A workforce optimization and scheduling platform designed to help Oil & Gas operations assign employees to shifts while satisfying operational requirements and controlling workforce costs.
+*Full-stack workforce scheduling and constrained optimization platform.*
 
-**Engineering Highlights**
+- **Automated workforce scheduling:** Modelled employee-to-shift assignments using Google OR-Tools CP-SAT.
+- **Enabled solver comparison:** Implemented a second optimization approach using PuLP and HiGHS MILP.
+- **Improved schedule reliability:** Developed an independent validator to audit generated schedules against operational constraints.
+- **Preserved historical reproducibility:** Implemented immutable configuration snapshots and scenario restoration.
+- **Reduced scheduling disruption:** Added absence re-optimization with penalties to preserve unaffected assignments.
+- **Supported operational governance:** Built approval, publishing, audit and CSV/PDF export workflows.
 
-- Full-stack architecture using React, TypeScript, Django REST Framework and PostgreSQL.
-- Workforce management covering locations, employees, job roles, shifts and staffing requirements.
-- Constraint-based scheduling using Google OR-Tools CP-SAT.
-- Mathematical optimization using PuLP and HiGHS MILP.
-- Shift-specific overtime accounting and effective-dated employee compensation.
-- Configuration snapshots for reproducible optimization runs.
-- Shortfall diagnostics for identifying unmet staffing requirements.
-- JWT authentication and role-based application workflows.
+**Stack:** React · TypeScript · Django · DRF · PostgreSQL · OR-Tools · CP-SAT · PuLP · HiGHS · Docker
 
-**Tech Stack:** Python · Django · DRF · React · TypeScript · PostgreSQL · OR-Tools · CP-SAT · PuLP · HiGHS · Docker
+### 2. Swastika Nirman — Real Estate Website & CRM
 
-### 🏗️ 2. Swastika Nirman Group — Real Estate CRM Platform
+[**View Repository →**](https://github.com/spandanchatterjee9/swastikanirman)
 
-**Status:** Active development · Private project
+*Full-stack real estate website and internal CRM.*
 
-A full-stack real estate management and CRM platform for Swastika Nirman Group, an Ongole-based real estate developer.
+- **Unified property workflows:** Built a platform for managing residential projects, properties and enquiries.
+- **Structured customer management:** Developed lead tracking and sales-oriented CRM workflows.
+- **Established a full-stack architecture:** Integrated React, Django REST Framework and PostgreSQL.
+- **Improved application reliability:** Added transactional booking protection, API documentation and automated tests.
+- **Prepared for deployment:** Containerized the application using Docker Compose.
 
-**Project Scope**
+**Stack:** React · TypeScript · Vite · Django · DRF · PostgreSQL · Docker · Framer Motion · Three.js
 
-- Real estate project and property management.
-- Customer enquiry and lead management.
-- CRM workflows and sales operations.
-- Backend APIs and database-driven business workflows.
-- Website development and business automation.
-- Technical architecture, production-readiness and security audits.
+### 3. MCube — AI-Powered Deployment Sizing Estimator
 
-**Architecture:** React / Next.js · Django REST Framework · PostgreSQL · Cloud Storage · Docker
+[**View Repository →**](https://github.com/spandanchatterjee9/mcube-sizing-estimator)
 
-### 🤖 3. MCube AI Sizing Estimator — Enterprise GenAI Application
+*AI-assisted infrastructure sizing and deployment recommendation application.*
 
-An AI-powered application designed to generate deployment sizing recommendations from infrastructure requirements.
+- **Automated deployment recommendations:** Integrated an LLM-powered service to generate infrastructure sizing suggestions.
+- **Separated application responsibilities:** Designed independent frontend, backend and AI service layers.
+- **Connected AI to application workflows:** Developed FastAPI services and a Next.js interface.
+- **Supported containerized development:** Used Docker Compose and MariaDB.
 
-**Engineering Highlights**
-
-- Next.js and React frontend.
-- Separate FastAPI backend and AI service.
-- LLM-powered specification recommendation workflow.
-- MariaDB integration.
-- Docker Compose-based multi-service architecture.
-
-**Tech Stack:** Python · FastAPI · Next.js · React · LLMs · MariaDB · Docker
+**Stack:** Python · FastAPI · Next.js · React · LLMs · OpenRouter · MariaDB · Docker
 
 ---
 
-### 🩺 Healthcare AI and Machine Learning
+## 🧠 Healthcare AI & Machine Learning
 
-### 4. NeuroScreen AI — Explainable Alzheimer's Staging
+### 4. NeuroScreen AI — MRI-Based Alzheimer's Research
 
 [**View Repository →**](https://github.com/spandanchatterjee9/alzheimers-ai-detection-system)
 
-An academic research framework for three-class cognitive impairment staging using structural MRI and clinical biomarkers.
+*Research framework exploring Alzheimer's classification using structural MRI and clinical biomarkers.*
 
-**Research and Engineering**
+- **Built a multimodal research pipeline:** Combined MRI-derived representations with clinical tabular information.
+- **Designed leakage-aware evaluation:** Implemented subject-grouped five-fold cross-validation.
+- **Evaluated modelling approaches:** Compared MRI-only and multimodal models.
+- **Improved research transparency:** Audited clinical-text experiments for target leakage.
 
-- Harmonized OASIS-1 and ADNI MRI and clinical cohorts.
-- Evaluated 475 MRI scans from 320 unique subjects.
-- Multi-Kernel ResNet-18 architecture for MRI analysis.
-- Multimodal fusion of MRI and clinical tabular biomarkers.
-- Subject-grouped 5-fold cross-validation.
-- Audited training and evaluation pipelines for target leakage.
-- Model registry and documented experiment comparisons.
+**Selected repository-reported results**
 
-**Selected Repository-Reported Results**
+| Experiment | Result |
+|---|---:|
+| MRI + clinical features including MMSE | 67.37% mean accuracy |
+| MRI-only model | 41.20% balanced accuracy |
+| Historical multimodal single-split experiment | 76.00% accuracy |
 
-| Model                                  | Evaluation                |                   Result |
-| -------------------------------------- | ------------------------- | -----------------------: |
-| MRI + clinical features including MMSE | Subject-grouped 5-fold CV |     67.37% mean accuracy |
-| MRI-only Multi-Kernel ResNet           | Subject-grouped 5-fold CV | 41.20% balanced accuracy |
-| Historical multimodal experiment       | Single test split         |          76.00% accuracy |
+*Experimental results, not clinically validated diagnostic performance.*
 
-The historical single-split result is not an MRI-only result. The research repository explicitly distinguishes it from the cross-validation results.
+**Stack:** Python · PyTorch · MRI · Computer Vision · Multimodal ML · Scikit-learn
 
-**Tech Stack:** Python · PyTorch · FastAPI · Computer Vision · MRI · Multimodal ML · Scikit-learn
-
-### 5. E-Nose Prostate Cancer Detection with Explainable AI
+### 5. E-Nose Prostate Cancer — Explainable Deep Learning
 
 [**View Repository →**](https://github.com/spandanchatterjee9/E-Nose-Prostate-Cancer-XAI)
 
-An explainable AI research platform for classifying prostate cancer and benign prostatic hyperplasia using temporal VOC sensor responses from a 32-channel Electronic Nose.
+*Non-invasive prostate cancer classification research using Electronic Nose VOC sensor signals.*
 
-**Highlights**
+- **Modelled temporal sensor patterns:** Represented 32-channel sensor responses as structured sequences.
+- **Developed a hybrid architecture:** Combined CNN, GRU and attention mechanisms.
+- **Improved model interpretability:** Integrated SHAP, attention weights and feature-saliency explanations.
+- **Connected research to an application:** Built a Next.js frontend and FastAPI inference backend.
 
-- Hybrid CNN-GRU-Attention architecture.
-- Temporal sensor response representation.
-- TreeSHAP and KernelSHAP explainability for tabular models.
-- Attention weights and feature saliency for the sequence model.
-- Class-weighted training to address class imbalance.
-- Full-stack application with Next.js and FastAPI.
+**Stack:** Python · TensorFlow · CNN · GRU · Attention · SHAP · FastAPI · Next.js
 
-**Tech Stack:** Python · TensorFlow · CNN · GRU · Attention · SHAP · FastAPI · Next.js · TypeScript
-
-### 6. E-Nose Diabetes Screening Platform
+### 6. E-Nose Diabetes — AI Research Platform
 
 [**View Repository →**](https://github.com/spandanchatterjee9/e-nose_diabetes_platform)
 
-A modular AI research platform for diabetes-risk screening using Electronic Nose sensor telemetry.
+*Modular machine learning platform for diabetes-risk classification using E-Nose sensor telemetry.*
 
-**Highlights**
+- **Automated model tuning:** Integrated Optuna Bayesian optimization for Random Forest hyperparameters.
+- **Explained individual predictions:** Used SHAP global feature importance and local explanations.
+- **Tracked experiments:** Integrated MLflow for parameters, metrics and training artifacts.
+- **Connected ML workflows to users:** Developed FastAPI APIs and a React + TypeScript dashboard.
 
-- Random Forest classification pipeline.
-- Optuna Bayesian hyperparameter optimization.
-- SHAP global and local explainability.
-- MLflow experiment tracking.
-- FastAPI backend and React + TypeScript dashboard.
-- Docker Compose-based application architecture.
-
-**Tech Stack:** Python · FastAPI · Scikit-learn · Random Forest · Optuna · SHAP · MLflow · React · TypeScript · Docker
+**Stack:** Python · FastAPI · Scikit-learn · Random Forest · Optuna · SHAP · MLflow · React · Docker
 
 ### 7. GENETIC_ML — Alzheimer's Clinical Risk Prediction
 
 [**View Repository →**](https://github.com/spandanchatterjee9/GENETIC_ML)
 
-A separate clinical tabular machine learning application for Alzheimer's risk classification using demographic, cognitive and clinical parameters.
+*Tabular machine learning application for Alzheimer's risk classification.*
 
-**Highlights**
+- **Built a prediction pipeline:** Implemented preprocessing, feature selection, standardization and Random Forest inference.
+- **Compared candidate models:** Evaluated Random Forest, KNN, Decision Tree and Logistic Regression.
+- **Developed a validated API:** Used FastAPI and Pydantic for structured prediction requests.
+- **Documented model performance:** Repository reports 94.65% Random Forest accuracy and 92.36% F1-score.
 
-- FastAPI backend with Pydantic validation.
-- Random Forest classification and candidate model evaluation.
-- Feature selection and standardized preprocessing.
-- Interactive analytics dashboard.
-- Docker and Docker Compose setup.
-- Repository-documented Random Forest result: 94.65% accuracy.
+**Stack:** Python · FastAPI · Scikit-learn · Pandas · NumPy · Docker
 
-**Tech Stack:** Python · FastAPI · Scikit-learn · Pandas · NumPy · Docker · JavaScript
-
-*This is a clinical tabular prediction project, separate from the MRI-based NeuroScreen AI research project. Reported metrics are repository-documented and should not be interpreted as clinical validation.*
+*Separate from the MRI-based NeuroScreen research project. Experimental metrics are not clinical validation.*
 
 ---
 
-### 💻 Full-Stack and Blockchain Projects
+## 💻 Software Engineering & Blockchain
 
 ### 8. CampusTrace — Privacy-Aware Blockchain DApp
 
 [**View Repository →**](https://github.com/spandanchatterjee9/CampusTrace_DApp)
 
-A decentralized campus lost-and-found registry built using Ethereum smart contracts.
+*Decentralized campus lost-and-found registry built using Ethereum smart contracts.*
 
-**Highlights**
+- **Enabled tamper-evident reporting:** Stored lost-and-found records through Solidity smart contracts.
+- **Introduced hash-based claim verification:** Used keccak256 commitments instead of storing claim secrets in plaintext.
+- **Enforced ownership-based resolution:** Restricted report resolution to the original creator.
+- **Connected blockchain interactions:** Integrated MetaMask and Ethers.js.
+- **Verified contract behaviour:** Built automated Hardhat tests; repository documents 25 passing tests.
 
-- Solidity smart contract development.
-- Privacy-aware claim verification using `keccak256` hash commitments.
-- Creator-based access control for report resolution.
-- Ethers.js integration with MetaMask.
-- Ganache local blockchain environment.
-- Hardhat, Mocha and Chai automated testing.
-
-**Tech Stack:** Solidity · Ethereum · Hardhat · Ganache · Ethers.js · JavaScript
+**Stack:** Solidity · Ethereum · Hardhat · Ganache · Ethers.js · MetaMask
 
 ### 9. RevRent-ML — Vehicle Rental Price Comparison
 
 [**View Repository →**](https://github.com/spandanchatterjee9/RevRent-ML)
 
-A full-stack vehicle rental price comparison platform that aggregates listings from multiple vendors.
+*Full-stack rental comparison platform aggregating vehicle listings from multiple vendors.*
 
-**Highlights**
+- **Simplified rental discovery:** Enabled searches by city, vehicle type and price range.
+- **Supported price comparison:** Aggregated rental listings across vendors.
+- **Separated user responsibilities:** Implemented customer, vendor and admin workflows.
+- **Structured vendor management:** Added vendor approval and listing management.
+- **Automated data collection workflows:** Added background scraping support.
 
-- Search rentals by city, vehicle type and price range.
-- Compare listings from different vendors.
-- Customer, vendor and admin workflows.
-- Vendor registration and listing approval.
-- Background data scraping workflow.
-
-**Tech Stack:** React · Tailwind CSS · FastAPI · Python · MongoDB · JWT
-
-### 10. Software Engineering Project
-
-[**View Repository →**](https://github.com/spandanchatterjee9/SE_PROJECT)
-
-A software engineering project demonstrating frontend development using core web technologies.
-
-**Tech Stack:** HTML · CSS · JavaScript
+**Stack:** React · Tailwind CSS · FastAPI · Python · MongoDB · JWT
 
 ---
 
-## 🔬 Research and Engineering Focus
+## 🔬 Research and Engineering Interests
 
-| Domain                 | Areas                                                    |
-| ---------------------- | -------------------------------------------------------- |
-| Healthcare AI          | MRI analysis, E-Nose sensor data, clinical biomarkers    |
-| Explainable AI         | SHAP, feature attribution, attention and saliency        |
-| Optimization           | CP-SAT, MILP, workforce scheduling, constraint modelling |
-| Generative AI          | LLM integration, AI-assisted recommendations             |
-| Backend Engineering    | Django, FastAPI, REST APIs, authentication               |
-| Full-Stack Development | React, Next.js, TypeScript                               |
-| Infrastructure         | Docker, PostgreSQL, MariaDB, deployment architecture     |
+| Domain | Areas |
+|---|---|
+| Artificial Intelligence | Deep Learning, Predictive Modelling |
+| Healthcare AI | Medical Imaging, E-Nose Sensor Data |
+| Explainable AI | SHAP, Feature Attribution, Attention |
+| Operations Research | CP-SAT, MILP, Scheduling |
+| Generative AI | LLM Integration, AI Recommendations |
+| Backend Engineering | Django, FastAPI, REST APIs |
+| Infrastructure | Docker, Cloud, CI/CD |
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=spandanchatterjee9&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=spandanchatterjee9\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics and commit totals"/>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanchatterjee9\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" alt="Most used programming languages"/>
-\</p>
+<div align="center">
 
-\<p align="center">   \<img width="80%" src="[https://streak-stats.demolab.com?user=spandanchatterjee9&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=spandanchatterjee9\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
+<a href="https://github.com/spandanchatterjee9">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=spandanchatterjee9&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+</a>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=spandanchatterjee9\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub contribution activity"/> \</p>
+<a href="https://github.com/spandanchatterjee9">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=spandanchatterjee9&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most Used Languages" />
+</a>
 
-\<p align="center">   \<img src="[https://img.shields.io/github/followers/spandanchatterjee9?style=for-the-badge&label=Followers](https://img.shields.io/github/followers/spandanchatterjee9?style=for-the-badge\&label=Followers)" alt="GitHub followers"/>   \<img src="[https://img.shields.io/github/stars/spandanchatterjee9?style=for-the-badge&label=Total%20Stars](https://img.shields.io/github/stars/spandanchatterjee9?style=for-the-badge\&label=Total%20Stars)" alt="GitHub stars"/>   \<img src="[https://img.shields.io/github/commit-activity/y/spandanchatterjee9/alzheimers-ai-detection-system?style=for-the-badge&label=NeuroScreen%20Commits%2FYear](https://img.shields.io/github/commit-activity/y/spandanchatterjee9/alzheimers-ai-detection-system?style=for-the-badge\&label=NeuroScreen%20Commits%2FYear)" alt="NeuroScreen yearly commits"/> \</p>
+<br/>
 
-*GitHub statistics are fetched dynamically by the services above. They may be cached and can take time to refresh. The commit activity badge shown here is for NeuroScreen only; the statistics card displays the broader account commit total.*
+<a href="https://github.com/spandanchatterjee9">
+  <img width="75%" src="https://streak-stats.demolab.com?user=spandanchatterjee9&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</a>
+
+<br/>
+
+<a href="https://github.com/spandanchatterjee9">
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=spandanchatterjee9&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/spandanchatterjee9?style=for-the-badge&label=Followers" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/stars/spandanchatterjee9?style=for-the-badge&label=Stars" alt="GitHub Stars" />
+
+</div>
+
+*Statistics are dynamically fetched from GitHub and third-party services. Updates may be delayed by caching. Private repository activity may not be included in all analytics services.*
 
 ---
 
 ## 🎯 Current Focus
 
 - Building optimization-driven decision-support systems.
-- Developing reliable machine learning and AI applications.
+- Developing reliable AI and machine learning applications.
 - Exploring LLM-powered enterprise applications.
 - Improving backend architecture and API engineering.
 - Studying mathematical optimization and operations research.
 - Building reproducible and explainable ML pipelines.
 
+---
+
 ## 🤝 Open to Opportunities
 
-Interested in:
+Interested in opportunities involving:
 
-- AI Engineer / Machine Learning Engineer roles.
-- Optimization Engineer and Operations Research opportunities.
-- Backend and Full-Stack Software Engineering roles.
-- Applied AI and healthcare research collaborations.
+- AI / Machine Learning Engineering
+- Operations Research and Optimization
+- Backend and Full-Stack Engineering
+- Applied AI and Healthcare Research
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/spandan-chatterjee-871986295/](https://www.linkedin.com/in/spandan-chatterjee-871986295/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:spandan.chatterjee\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/spandanchatterjee9](https://github.com/spandanchatterjee9)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=spandanchatterjee9&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=spandanchatterjee9\&style=for-the-badge\&color=blue)" alt="Profile views"/>
-\</p>
+<a href="https://www.linkedin.com/in/spandan-chatterjee-871986295/">
+  <img src="https://img.shields.io/badge/LinkedIn-Spandan_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+</a>
 
-\<h3 align="center">
-&#x20; Building practical systems at the intersection of AI, optimization and software engineering.
-\</h3>
+<a href="mailto:spandan.chatterjee@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" alt="Email" />
+</a>
+
+<a href="https://github.com/spandanchatterjee9">
+  <img src="https://img.shields.io/badge/GitHub-spandanchatterjee9-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=spandanchatterjee9&style=for-the-badge&color=blue" alt="Profile Views" />
+
+<h3>Building practical systems at the intersection of AI, optimization and software engineering.</h3>
+
+**Thanks for visiting! ⭐**
+
+</div>
